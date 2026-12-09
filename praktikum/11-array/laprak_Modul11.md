@@ -1,4 +1,4 @@
-# <h1 align="center">Laporan Praktikum Modul 12 - Array</h1>
+# <h1 align="center">Laporan Praktikum Modul 11 - Array</h1>
 <p align="center">Firas Abdurrahman Sandro - 109092600009</p>
 
 ## Dasar Teori

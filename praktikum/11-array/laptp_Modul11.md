@@ -1,4 +1,4 @@
-# <h1 align="center">Tugas Pendahuluan Modul 12 - Array</h1>
+# <h1 align="center">Tugas Pendahuluan Modul 11 - Array</h1>
 <p align="center">Firas Abdurrahman Sandro - 109092600009</p>
 
 ### 1. Array dalam Bahasa Go

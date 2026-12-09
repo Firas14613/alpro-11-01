@@ -1,4 +1,4 @@
-# <h1 align="center">Tugas Pendahuluan Modul 13 - Find Min Max</h1>
+# <h1 align="center">Tugas Pendahuluan Modul 12 - Pencarian Nilai Ekstrem</h1>
 <p align="center">Firas Abdurrahman Sandro - 109092600009</p>
 
 ### 1. Pencarian Nilai Minimum dan Maksimum pada Array
